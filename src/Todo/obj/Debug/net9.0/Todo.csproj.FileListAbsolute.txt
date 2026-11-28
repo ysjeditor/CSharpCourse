@@ -142,3 +142,4 @@ C:\Users\Administrator\Documents\GitHub\윤성진게임개발계좌제\CSharpCou
 C:\Users\Administrator\Documents\GitHub\윤성진게임개발계좌제\CSharpCourse\src\Todo\obj\Debug\net9.0\Todo.dll
 C:\Users\Administrator\Documents\GitHub\윤성진게임개발계좌제\CSharpCourse\src\Todo\obj\Debug\net9.0\refint\Todo.dll
 C:\Users\Administrator\Documents\GitHub\윤성진게임개발계좌제\CSharpCourse\src\Todo\obj\Debug\net9.0\Todo.pdb
+D:\윤성진게임개발계좌제\CSharpCourse\src\Todo\obj\Debug\net9.0\Todo.csproj.AssemblyReference.cache

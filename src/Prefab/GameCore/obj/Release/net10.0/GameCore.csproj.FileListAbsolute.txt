@@ -1,0 +1,13 @@
+D:\윤성진게임개발계좌제\CSharpCourse\src\Prefab\GameCore\bin\Release\net10.0\GameCore.deps.json
+D:\윤성진게임개발계좌제\CSharpCourse\src\Prefab\GameCore\bin\Release\net10.0\GameCore.dll
+D:\윤성진게임개발계좌제\CSharpCourse\src\Prefab\GameCore\bin\Release\net10.0\GameCore.pdb
+D:\윤성진게임개발계좌제\CSharpCourse\src\Prefab\GameCore\obj\Release\net10.0\GameCore.GeneratedMSBuildEditorConfig.editorconfig
+D:\윤성진게임개발계좌제\CSharpCourse\src\Prefab\GameCore\obj\Release\net10.0\GameCore.AssemblyInfoInputs.cache
+D:\윤성진게임개발계좌제\CSharpCourse\src\Prefab\GameCore\obj\Release\net10.0\GameCore.AssemblyInfo.cs
+D:\윤성진게임개발계좌제\CSharpCourse\src\Prefab\GameCore\obj\Release\net10.0\GameCore.csproj.CoreCompileInputs.cache
+D:\윤성진게임개발계좌제\CSharpCourse\src\Prefab\GameCore\obj\Release\net10.0\GameCore.sourcelink.json
+D:\윤성진게임개발계좌제\CSharpCourse\src\Prefab\GameCore\obj\Release\net10.0\GameCore.dll
+D:\윤성진게임개발계좌제\CSharpCourse\src\Prefab\GameCore\obj\Release\net10.0\refint\GameCore.dll
+D:\윤성진게임개발계좌제\CSharpCourse\src\Prefab\GameCore\obj\Release\net10.0\GameCore.pdb
+D:\윤성진게임개발계좌제\CSharpCourse\src\Prefab\GameCore\obj\Release\net10.0\ref\GameCore.dll
+D:\윤성진게임개발계좌제\CSharpCourse\src\Prefab\GameCore\obj\Release\net10.0\GameCore.csproj.Up2Date
