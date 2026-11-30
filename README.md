@@ -21,6 +21,8 @@
 | 2026-11-25 | 내가 모르는 프로그래밍 용어 | [TIL](./docs/TodayILearn/20261125내가모르는프로그래밍용어TIL.md) |
 | 2026-11-25 | 배열과 foreach문 학습 | [TIL](./docs/TodayILearn/20261125TIL.md) |
 | 2026-11-26 | 메서드와 범위에 대한 학습 | [TIL](./docs/TodayILearn/20261126내가모르는프로그래밍용어TIL.md) |
+| 2026-11-30 | 테트리스 게임 분석 | [게임 분석](./참조용/template/game-analysis.md) |
+| 2026-11-30 | 게임 엔진 개발 0.3.1 | [게임 엔진](MyGameEngine/ConsoleEngine/standard/docs/ChangeLog.md) |
 
 ## 바로가기
 ![flow Chart](<assets/svg AI로 만들어본것.svg>)
