@@ -8,19 +8,19 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\ysy90\\.nuget\\packages\\": {}
+    "/Users/yoon/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\윤성진게임개발계좌제\\CSharpCourse\\src\\Prefab\\GameCore\\GameCore.csproj",
+      "projectUniqueName": "/Users/yoon/Desktop/윤성진계좌제/CSharpCourse/src/Prefab/GameCore/GameCore.csproj",
       "projectName": "GameCore",
-      "projectPath": "D:\\윤성진게임개발계좌제\\CSharpCourse\\src\\Prefab\\GameCore\\GameCore.csproj",
-      "packagesPath": "C:\\Users\\ysy90\\.nuget\\packages\\",
-      "outputPath": "D:\\윤성진게임개발계좌제\\CSharpCourse\\src\\Prefab\\GameCore\\obj\\",
+      "projectPath": "/Users/yoon/Desktop/윤성진계좌제/CSharpCourse/src/Prefab/GameCore/GameCore.csproj",
+      "packagesPath": "/Users/yoon/.nuget/packages/",
+      "outputPath": "/Users/yoon/Desktop/윤성진계좌제/CSharpCourse/src/Prefab/GameCore/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\ysy90\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "/Users/yoon/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -45,7 +45,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "11.0.100"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net10.0": {
@@ -67,7 +67,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
